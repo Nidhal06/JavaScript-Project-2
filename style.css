@@ -1,0 +1,59 @@
+/* Reset & fonts */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background: #f5f6fa;
+  color: #333;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2f3640;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #40739e;
+}
+
+/* Card styling */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Result lines */
+.result-line {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.highlight {
+  color: #e84118;
+  font-weight: bold;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  .card {
+    padding: 15px;
+  }
+  .result-line {
+    font-size: 14px;
+  }
+}
